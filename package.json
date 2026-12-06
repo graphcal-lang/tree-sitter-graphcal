@@ -20,7 +20,7 @@
   "devDependencies": {
     "tree-sitter-cli": "0.27.2"
   },
-  "packageManager": "pnpm@12.23.0",
+  "packageManager": "pnpm@12.24.0",
   "tree-sitter": [
     {
       "scope": "source.graphcal",
